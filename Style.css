@@ -115,3 +115,86 @@ footer p {
     background-color: white;
     color: #263448;
 }
+
+/* Project 10 - Contact Page */
+
+.contact-container {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+.contact-container h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #17324f;
+    margin-top: 0;
+}
+
+.contact-container p {
+    text-align: center;
+    color: #263448;
+    margin-bottom: 25px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form label {
+    font-weight: bold;
+    color: #17324f;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: inherit;
+    box-sizing: border-box;
+    background-color: #f2f5fa;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #17324f;
+    border-color: #17324f;
+    background-color: white;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form button {
+    background-color: #17324f;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #345678;
+}
+
+@media (max-width: 600px) {
+    .contact-container {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+}
