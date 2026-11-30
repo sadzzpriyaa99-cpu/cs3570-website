@@ -4,43 +4,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Sadia Rahman - Contact</title>
+    <link rel="stylesheet" href="Style.css">
 </head>
 
 <body>
 
     <header>
-        <h1>My Website</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="myportfolio.html">Portfolio</a>
-            <a href="contact.html">Contact</a>
-        </nav>
+        <h1>Sadia Saeed Rahman</h1>
+        <p>Computer Science Student at William Paterson University</p>
     </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="myportfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+    </nav>
 
     <main class="contact-container">
 
         <h2>Contact Me</h2>
 
-        <p>Have a question? Feel free to get in touch.</p>
+        <p>Have a question or want to get in touch?
+           Please fill out the form below.</p>
 
-        <form class="contact-form" action="#" method="post">
+        <form class="contact-form"
+              onsubmit="event.preventDefault(); alert('Thank you for your message! This is a demonstration form.');">
 
             <label for="name">Full Name</label>
-            <input type="text" id="name" name="name"
-                   placeholder="Enter your full name" required>
+            <input type="text"
+                   id="name"
+                   name="name"
+                   placeholder="Enter your full name"
+                   required>
 
             <label for="email">Email Address</label>
-            <input type="email" id="email" name="email"
-                   placeholder="Enter your email address" required>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   placeholder="Enter your email address"
+                   required>
 
             <label for="subject">Subject</label>
-            <input type="text" id="subject" name="subject"
-                   placeholder="Enter your subject" required>
+            <input type="text"
+                   id="subject"
+                   name="subject"
+                   placeholder="Enter your subject"
+                   required>
 
             <label for="message">Message</label>
-            <textarea id="message" name="message" rows="6"
+            <textarea id="message"
+                      name="message"
+                      rows="6"
                       placeholder="Write your message here..."
                       required></textarea>
 
@@ -51,7 +67,7 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 | My Website</p>
+        <p>&copy; 2026 Sadia Saeed Rahman. All rights reserved.</p>
     </footer>
 
 </body>
