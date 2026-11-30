@@ -131,6 +131,71 @@
                 font-size: 28px;
             }
         }
+        
+.skills-section {
+    max-width: 1140px;
+    margin: 0 auto 50px;
+    padding: 25px;
+}
+
+.skills-section h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #292524;
+}
+
+.skills-section p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.table-container {
+    overflow-x: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.skills-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.skills-table th {
+    background-color: #292524;
+    color: white;
+    padding: 16px;
+    text-align: left;
+}
+
+.skills-table td {
+    padding: 16px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+.skills-table tbody tr:nth-child(even) {
+    background-color: #f0e5da;
+}
+
+.skills-table tbody tr:hover {
+    background-color: #e5d3c1;
+}
+
+@media (max-width: 600px) {
+    .skills-table th,
+    .skills-table td {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .skills-section {
+        padding: 15px;
+    }
+}
+
     </style>
 </head>
 
